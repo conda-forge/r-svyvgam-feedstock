@@ -3,7 +3,7 @@
 
 package:
   name: r-svyvgam
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fa26e88779cdc0f968d8f51c41c5be9619e40862751813d83152d174736af753
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
